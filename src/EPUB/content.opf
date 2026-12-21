@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-12-21T19:15:41Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20261221191541</dc:identifier>
+    <dc:title>प्रह्लादभक्ति कथा</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">मोतीराम भट्ट</dc:creator>
+    <dc:date>2026-12-21T19:15:41Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="राष्ट्रिय युवा सेवा कोष (मोती ग्रन्थावली)"></meta>
+    <meta name="source_edition" content="प्रथम"></meta>
+    <meta name="source_year" content="२०४५"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="प्रह्लादभक्ति कथा १९४८ साल वसन्त पञ्चमीमा पहिलो पटक छापिएको हो । यसको लगत्तै एक वर्षपछि यो फेरि छापियो १९४९ सालको सोही तिथिमा । यसरी एक वर्षको फरकमा यो पुस्तक मोतीरामका समयमा दुइ पटक छापिएको पाइन्छ । पहिलो पटक भारत जीवनबाट र दोस्रो पटक गोरखा पुस्तकालय रामघाटबाट छापिएको यो पुस्तकलाई पछि अन्य प्रकाशकहरूले पनि छापेको पाइन्छ । नेपालबाट नरदेव मोतीकृष्ण कम्पनीले १९६२ सालमा प्रह्लादभक्ति कथा छपाउँदा अघिल्ला दुइ संस्करणमा भएको 'समर्पण' हटाइएको छ । 'समर्पण' मा चम्पारन रामनगरका राजा मोहनविक्रम शाहदेवको प्रशंसा भएकाले नेपालबाट प्रकाशित हुने पुस्तकमा सो नरहनु नै उचित ठानिएको हो कि ! बनारसमा पुण्यप्रसादले र काठमाडौंमा भक्तबहादुर पब्लिसरले पनि यस पुस्तकका प्रकाशनहरू निकालेको पाइन्छ ।&#10;–रमा शर्मा"></meta>
+    <meta name="book_genre" content="खण्डकाव्य"></meta>
+    <meta name="book_slug" content="prhaladbhakti-katha"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/prhalad-samarpan.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/prhalad-sampadakiya.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/prathamodhyaya.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/dvitiyodhyaya.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/trritiyodhyaya.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/chaturthodhyaya.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/panchamodhyaya.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+  </spine>
+</package>
